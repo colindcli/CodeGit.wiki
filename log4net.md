@@ -1,4 +1,4 @@
-`<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <configuration>
   <configSections>
     <section name="log4net" type="log4net.Config.Log4NetConfigurationSectionHandler, log4net" />
@@ -155,8 +155,9 @@
 
   </log4net>
 </configuration>
-`
-`using log4net;
+
+
+using log4net;
 using System;
 using System.Diagnostics;
 using System.Reflection;
@@ -243,5 +244,3 @@ namespace WeProject.Common.log4
         }
     };
 }
-
-`
